@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+docs/
+# --- peptide-rep-benchmark data ---------------------------------------
+# Raw downloads are regenerable (see scripts/ docstrings) and large.
+data/raw/
+# Model outputs: large, regenerable from inputs/ + the pinned Boltz version.
+runs/
+# The curated manifest IS the spine of the project -- keep it in git.
+!data/curated/
