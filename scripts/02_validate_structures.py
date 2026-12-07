@@ -27,6 +27,10 @@ MIN_PEPTIDE_COVERAGE = 0.80
 # Peptide length bounds re-checked AFTER truncation to the observed segment.
 MIN_PEP_LEN, MAX_PEP_LEN = 5, 25
 
+# Longest C-N distance still counted as a peptide bond. Real bonds are ~1.33 A;
+# a chain break leaves several A of empty space, so nothing lands near 1.5.
+MAX_PEPTIDE_BOND = 1.5
+
 
 def rel(p: Path) -> str:
     try:
@@ -108,13 +112,19 @@ def validate(row: dict, cif_path: Path) -> tuple[bool, str, dict]:
         return False, (f"observed peptide length {len(obs_pep)} outside "
                        f"{MIN_PEP_LEN}-{MAX_PEP_LEN} after truncation"), {}
 
-    # Contiguous numbering check for internal gaps
-    nums = [r.seqid.num for r in pep]
-    if len(nums) > 1:
-        expected = list(range(nums[0], nums[0] + len(nums)))
-        if nums != expected:
-            missing = sorted(set(expected) - set(nums))
-            return False, f"peptide numbering gap at {missing[:5]}", {}
+    # Check for chain breaks in the peptide: C-N distance between consecutive residues.
+    residues = list(pep)
+    for a_res, b_res in zip(residues, residues[1:]):
+        c = next((a for a in a_res if a.name == "C"), None)
+        n = next((a for a in b_res if a.name == "N"), None)
+        if c is None or n is None:
+            return False, (f"missing backbone C/N between "
+                           f"{a_res.name}{a_res.seqid.num} and "
+                           f"{b_res.name}{b_res.seqid.num}"), {}
+        d = c.pos.dist(n.pos)
+        if d > MAX_PEPTIDE_BOND:
+            return False, (f"chain break between {a_res.name}{a_res.seqid.num} "
+                           f"and {b_res.name}{b_res.seqid.num}: C-N {d:.2f} A"), {}
 
     # Check observed sequence against Propedia's record.
     prop_pep = row["peptide_seq"].strip().upper()
@@ -165,7 +175,7 @@ def validate(row: dict, cif_path: Path) -> tuple[bool, str, dict]:
         "observed_receptor_len": len(obs_rec),
         "n_polymer_chains": n_poly,
         "n_peptide_altloc_atoms": n_altloc,
-        "peptide_resnum_start": nums[0] if nums else "",
+        "peptide_resnum_start": residues[0].seqid.num if residues else "",
     }
 
 
