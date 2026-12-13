@@ -1,0 +1,9102 @@
+{
+ "9F6S": {
+  "peptide_seq": "DQLIDL",
+  "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@@H](N)CC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "CG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 12,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 13,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "GLN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "ILE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 47,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "4Z8J": {
+  "peptide_seq": "EEWETVM",
+  "smiles": "CSCC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H](N)CCC(=O)O)[C@@H](C)O)C(C)C)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "S",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "SD",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "NE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CZ2",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CZ3",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CE3",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "CD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "TRP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "CG1",
+    "ambiguous": true
+   },
+   {
+    "idx": 60,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "VAL",
+    "atom_name": "CG2",
+    "ambiguous": true
+   },
+   {
+    "idx": 61,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "MET",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "8TXF": {
+  "peptide_seq": "APKFGDWDENNPSSADGYTHIFNKV",
+  "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@@H]1CCCN1C(=O)[C@H](CC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CC(=O)O)NC(=O)CNC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1C(=O)[C@H](C)N)[C@@H](C)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCCCN)C(=O)N[C@H](C(=O)O)C(C)C",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "CG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "CD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "N",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "CE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "N",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "ND1",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "N",
+    "res_num": 20,
+    "res_name": "HIS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "O",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "O",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 27,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "O",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "OH",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 31,
+    "element": "N",
+    "res_num": 18,
+    "res_name": "TYR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "O",
+    "res_num": 17,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "N",
+    "res_num": 17,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "N",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "O",
+    "res_num": 15,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "O",
+    "res_num": 14,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "O",
+    "res_num": 14,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "N",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "O",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "O",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "ND2",
+    "ambiguous": false
+   },
+   {
+    "idx": 74,
+    "element": "O",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 75,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "ASN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 76,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 77,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 78,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 79,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 80,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 81,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "ND2",
+    "ambiguous": false
+   },
+   {
+    "idx": 82,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 83,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ASN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 84,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 85,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 86,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 87,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 88,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 89,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 90,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 91,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 92,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 93,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 94,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 95,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 96,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 97,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 98,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 99,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 100,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 101,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 102,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 103,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 104,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 105,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 106,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 107,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "NE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 108,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 109,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CZ2",
+    "ambiguous": false
+   },
+   {
+    "idx": 110,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 111,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CZ3",
+    "ambiguous": false
+   },
+   {
+    "idx": 112,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CE3",
+    "ambiguous": false
+   },
+   {
+    "idx": 113,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "CD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 114,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "TRP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 115,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 116,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 117,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 118,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 119,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 120,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 121,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 122,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 123,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 124,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 125,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 126,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 127,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 128,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 129,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 130,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 131,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 132,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 133,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 134,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 135,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 136,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 137,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 138,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 139,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 140,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 141,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 142,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 143,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 144,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 145,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "NZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 146,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "LYS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 147,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 148,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 149,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 150,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 151,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 152,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 153,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 154,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 155,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 156,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 157,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 158,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 159,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 160,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 161,
+    "element": "O",
+    "res_num": 19,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 162,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 163,
+    "element": "O",
+    "res_num": 21,
+    "res_name": "ILE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 164,
+    "element": "N",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 165,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 166,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 167,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 168,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 169,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 170,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 171,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 172,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 173,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 174,
+    "element": "O",
+    "res_num": 22,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 175,
+    "element": "N",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 176,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 177,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 178,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 179,
+    "element": "N",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "ND2",
+    "ambiguous": false
+   },
+   {
+    "idx": 180,
+    "element": "O",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 181,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 182,
+    "element": "O",
+    "res_num": 23,
+    "res_name": "ASN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 183,
+    "element": "N",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 184,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 185,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 186,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 187,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 188,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 189,
+    "element": "N",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "NZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 190,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 191,
+    "element": "O",
+    "res_num": 24,
+    "res_name": "LYS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 192,
+    "element": "N",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 193,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 194,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 195,
+    "element": "O",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 196,
+    "element": "O",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "OXT",
+    "ambiguous": false
+   },
+   {
+    "idx": 197,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 198,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "CG1",
+    "ambiguous": true
+   },
+   {
+    "idx": 199,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "VAL",
+    "atom_name": "CG2",
+    "ambiguous": true
+   }
+  ]
+ },
+ "4LN2": {
+  "peptide_seq": "LAPPKPPLPE",
+  "smiles": "CC(C)C[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@H](C)NC(=O)[C@@H](N)CC(C)C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "NZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "LYS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 55,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 56,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 74,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLU",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "7W0Q": {
+  "peptide_seq": "VGTTLEALFQ",
+  "smiles": "CC(C)C[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@@H](N)C(C)C)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(N)=O)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 27,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "CG1",
+    "ambiguous": true
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "VAL",
+    "atom_name": "CG2",
+    "ambiguous": true
+   },
+   {
+    "idx": 47,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 60,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 61,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 63,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 64,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 74,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 75,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLN",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "1RDQ": {
+  "peptide_seq": "TTYADFIASGRTGRRNAIHD",
+  "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](C)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](NC(=O)[C@@H](N)[C@@H](C)O)[C@@H](C)O)[C@@H](C)CC)[C@@H](C)O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](CC(=O)O)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "CG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 17,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "N",
+    "res_num": 17,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "N",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "ND2",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "N",
+    "res_num": 16,
+    "res_name": "ASN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "O",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "O",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "N",
+    "res_num": 13,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "O",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "O",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 74,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 75,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 76,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 77,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 78,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 79,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 80,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 81,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 82,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 83,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 84,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 85,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 86,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 87,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 88,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 89,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 90,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 91,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 92,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 93,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 94,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 95,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 96,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 97,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 98,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 99,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 100,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 101,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 102,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 103,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 104,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 105,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 106,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 107,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 108,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 109,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 110,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 111,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "OH",
+    "ambiguous": false
+   },
+   {
+    "idx": 112,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 113,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 114,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "TYR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 115,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 116,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 117,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 118,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 119,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 120,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 121,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 122,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 123,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 124,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 125,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 126,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 127,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 128,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 129,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 130,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "CG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 131,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 132,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ILE",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 133,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 134,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 135,
+    "element": "O",
+    "res_num": 12,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 136,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 137,
+    "element": "O",
+    "res_num": 18,
+    "res_name": "ILE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 138,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 139,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 140,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 141,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 142,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 143,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 144,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 145,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "ND1",
+    "ambiguous": false
+   },
+   {
+    "idx": 146,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 147,
+    "element": "O",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 148,
+    "element": "N",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 149,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 150,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 151,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 152,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 153,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 154,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 155,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 156,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "ASP",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "8Q6E": {
+  "peptide_seq": "LDLETLAPYIPMDGEDFQL",
+  "smiles": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1CCCN1C(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@@H](N)CC(C)C)[C@@H](C)O)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCSC)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CC(C)C)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "CG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 12,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "OH",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 17,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "TYR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 37,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 57,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 58,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 74,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 75,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 76,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 77,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 78,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 79,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "ILE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 80,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 81,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 82,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 83,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 84,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 85,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 86,
+    "element": "O",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 87,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 88,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 89,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 90,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 91,
+    "element": "S",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "SD",
+    "ambiguous": false
+   },
+   {
+    "idx": 92,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 93,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 94,
+    "element": "O",
+    "res_num": 12,
+    "res_name": "MET",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 95,
+    "element": "N",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 96,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 97,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 98,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 99,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 100,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 101,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 102,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 103,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 104,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 105,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 106,
+    "element": "O",
+    "res_num": 14,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 107,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 108,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 109,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 110,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 111,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 112,
+    "element": "O",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 113,
+    "element": "O",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 114,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 115,
+    "element": "O",
+    "res_num": 15,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 116,
+    "element": "N",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 117,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 118,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 119,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 120,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 121,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 122,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 123,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 124,
+    "element": "N",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 125,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 126,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 127,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 128,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 129,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 130,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 131,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 132,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 133,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 134,
+    "element": "O",
+    "res_num": 17,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 135,
+    "element": "N",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 136,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 137,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 138,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 139,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 140,
+    "element": "N",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 141,
+    "element": "O",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 142,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 143,
+    "element": "O",
+    "res_num": 18,
+    "res_name": "GLN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 144,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 145,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 146,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 147,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 148,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 149,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 150,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 151,
+    "element": "O",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 152,
+    "element": "O",
+    "res_num": 19,
+    "res_name": "LEU",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "8HLO": {
+  "peptide_seq": "GPGSEPPPKPPRS",
+  "smiles": "N=C(N)NCCC[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CO)NC(=O)CNC(=O)[C@@H]1CCCN1C(=O)CN)C(=O)N[C@@H](CO)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "O",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "NZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 74,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 75,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 76,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 77,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 78,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "PRO",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 79,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 80,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 81,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 82,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 83,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 84,
+    "element": "O",
+    "res_num": 12,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 85,
+    "element": "N",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 86,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 87,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 88,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 89,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 90,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 91,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "SER",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "1OAI": {
+  "peptide_seq": "DSGFSFGSK",
+  "smiles": "NCCCC[C@H](NC(=O)[C@H](CO)NC(=O)CNC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@@H](N)CC(=O)O)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "NZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 24,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 27,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CE1",
+    "ambiguous": true
+   },
+   {
+    "idx": 41,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CE2",
+    "ambiguous": true
+   },
+   {
+    "idx": 43,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 44,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "PHE",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 46,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 47,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "LYS",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ },
+ "9UGP": {
+  "peptide_seq": "SSAAQLTAARLKALGDELHQRTMWR",
+  "smiles": "CSCC[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](Cc1c[nH]cn1)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CO)NC(=O)[C@@H](N)CO)[C@@H](C)O)[C@@H](C)O)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O",
+  "atoms": [
+   {
+    "idx": 0,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 1,
+    "element": "S",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "SD",
+    "ambiguous": false
+   },
+   {
+    "idx": 2,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 3,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 4,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 5,
+    "element": "N",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 6,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 7,
+    "element": "O",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 8,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 9,
+    "element": "N",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 10,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 11,
+    "element": "O",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 12,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 13,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 14,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 15,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 16,
+    "element": "N",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 17,
+    "element": "C",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 18,
+    "element": "N",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 19,
+    "element": "N",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 20,
+    "element": "N",
+    "res_num": 21,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 21,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 22,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 23,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 24,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 25,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 26,
+    "element": "C",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 27,
+    "element": "N",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 28,
+    "element": "O",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 29,
+    "element": "N",
+    "res_num": 20,
+    "res_name": "GLN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 30,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 31,
+    "element": "O",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 32,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 33,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 34,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 35,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 36,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 37,
+    "element": "C",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "CE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 38,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "ND1",
+    "ambiguous": false
+   },
+   {
+    "idx": 39,
+    "element": "N",
+    "res_num": 19,
+    "res_name": "HIS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 40,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 41,
+    "element": "O",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 42,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 43,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 44,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 45,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 46,
+    "element": "C",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 47,
+    "element": "N",
+    "res_num": 18,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 48,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 49,
+    "element": "O",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 50,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 51,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 52,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 53,
+    "element": "C",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 54,
+    "element": "O",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 55,
+    "element": "O",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "OE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 56,
+    "element": "N",
+    "res_num": 17,
+    "res_name": "GLU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 57,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 58,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 59,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 60,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 61,
+    "element": "C",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 62,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "OD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 63,
+    "element": "O",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "OD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 64,
+    "element": "N",
+    "res_num": 16,
+    "res_name": "ASP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 65,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLY",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 66,
+    "element": "O",
+    "res_num": 15,
+    "res_name": "GLY",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 67,
+    "element": "C",
+    "res_num": 15,
+    "res_name": "GLY",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 68,
+    "element": "N",
+    "res_num": 15,
+    "res_name": "GLY",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 69,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 70,
+    "element": "O",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 71,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 72,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 73,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 74,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 75,
+    "element": "C",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 76,
+    "element": "N",
+    "res_num": 14,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 77,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 78,
+    "element": "O",
+    "res_num": 13,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 79,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 80,
+    "element": "C",
+    "res_num": 13,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 81,
+    "element": "N",
+    "res_num": 13,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 82,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 83,
+    "element": "O",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 84,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 85,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 86,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 87,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 88,
+    "element": "C",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "CE",
+    "ambiguous": false
+   },
+   {
+    "idx": 89,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "NZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 90,
+    "element": "N",
+    "res_num": 12,
+    "res_name": "LYS",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 91,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 92,
+    "element": "O",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 93,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 94,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 95,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 96,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 97,
+    "element": "C",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 98,
+    "element": "N",
+    "res_num": 11,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 99,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 100,
+    "element": "O",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 101,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 102,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 103,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 104,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 105,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 106,
+    "element": "C",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 107,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 108,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 109,
+    "element": "N",
+    "res_num": 10,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 110,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 111,
+    "element": "O",
+    "res_num": 9,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 112,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 113,
+    "element": "C",
+    "res_num": 9,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 114,
+    "element": "N",
+    "res_num": 9,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 115,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 116,
+    "element": "O",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 117,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 118,
+    "element": "C",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 119,
+    "element": "N",
+    "res_num": 8,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 120,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 121,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 122,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 123,
+    "element": "N",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 124,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 125,
+    "element": "O",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 126,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 127,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 128,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 129,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CD1",
+    "ambiguous": true
+   },
+   {
+    "idx": 130,
+    "element": "C",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "CD2",
+    "ambiguous": true
+   },
+   {
+    "idx": 131,
+    "element": "N",
+    "res_num": 6,
+    "res_name": "LEU",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 132,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 133,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 134,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 135,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 136,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 137,
+    "element": "C",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 138,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "NE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 139,
+    "element": "O",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "OE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 140,
+    "element": "N",
+    "res_num": 5,
+    "res_name": "GLN",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 141,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 142,
+    "element": "O",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 143,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 144,
+    "element": "C",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 145,
+    "element": "N",
+    "res_num": 4,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 146,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "ALA",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 147,
+    "element": "O",
+    "res_num": 3,
+    "res_name": "ALA",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 148,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "ALA",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 149,
+    "element": "C",
+    "res_num": 3,
+    "res_name": "ALA",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 150,
+    "element": "N",
+    "res_num": 3,
+    "res_name": "ALA",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 151,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 152,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 153,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 154,
+    "element": "C",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 155,
+    "element": "O",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 156,
+    "element": "N",
+    "res_num": 2,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 157,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "SER",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 158,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "SER",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 159,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "SER",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 160,
+    "element": "N",
+    "res_num": 1,
+    "res_name": "SER",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 161,
+    "element": "C",
+    "res_num": 1,
+    "res_name": "SER",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 162,
+    "element": "O",
+    "res_num": 1,
+    "res_name": "SER",
+    "atom_name": "OG",
+    "ambiguous": false
+   },
+   {
+    "idx": 163,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 164,
+    "element": "C",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 165,
+    "element": "O",
+    "res_num": 7,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 166,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 167,
+    "element": "C",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "CG2",
+    "ambiguous": false
+   },
+   {
+    "idx": 168,
+    "element": "O",
+    "res_num": 22,
+    "res_name": "THR",
+    "atom_name": "OG1",
+    "ambiguous": false
+   },
+   {
+    "idx": 169,
+    "element": "C",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 170,
+    "element": "O",
+    "res_num": 23,
+    "res_name": "MET",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 171,
+    "element": "N",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 172,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 173,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 174,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 175,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CD1",
+    "ambiguous": false
+   },
+   {
+    "idx": 176,
+    "element": "N",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "NE1",
+    "ambiguous": false
+   },
+   {
+    "idx": 177,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CE2",
+    "ambiguous": false
+   },
+   {
+    "idx": 178,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CZ2",
+    "ambiguous": false
+   },
+   {
+    "idx": 179,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 180,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CZ3",
+    "ambiguous": false
+   },
+   {
+    "idx": 181,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CE3",
+    "ambiguous": false
+   },
+   {
+    "idx": 182,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "CD2",
+    "ambiguous": false
+   },
+   {
+    "idx": 183,
+    "element": "C",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 184,
+    "element": "O",
+    "res_num": 24,
+    "res_name": "TRP",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 185,
+    "element": "N",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "N",
+    "ambiguous": false
+   },
+   {
+    "idx": 186,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "CA",
+    "ambiguous": false
+   },
+   {
+    "idx": 187,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "CB",
+    "ambiguous": false
+   },
+   {
+    "idx": 188,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "CG",
+    "ambiguous": false
+   },
+   {
+    "idx": 189,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "CD",
+    "ambiguous": false
+   },
+   {
+    "idx": 190,
+    "element": "N",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "NE",
+    "ambiguous": false
+   },
+   {
+    "idx": 191,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "CZ",
+    "ambiguous": false
+   },
+   {
+    "idx": 192,
+    "element": "N",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "NH1",
+    "ambiguous": false
+   },
+   {
+    "idx": 193,
+    "element": "N",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "NH2",
+    "ambiguous": false
+   },
+   {
+    "idx": 194,
+    "element": "C",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "C",
+    "ambiguous": false
+   },
+   {
+    "idx": 195,
+    "element": "O",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "O",
+    "ambiguous": false
+   },
+   {
+    "idx": 196,
+    "element": "O",
+    "res_num": 25,
+    "res_name": "ARG",
+    "atom_name": "OXT",
+    "ambiguous": false
+   }
+  ]
+ }
+}
