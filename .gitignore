@@ -222,6 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+cluster-commands/
 docs/
 # --- peptide-rep-benchmark data ---------------------------------------
 # Raw downloads are regenerable (see scripts/ docstrings) and large.

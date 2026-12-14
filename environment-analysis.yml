@@ -1,0 +1,59 @@
+name: peptide-rep-analysis
+
+# Scoring and analysis only: no prediction, no GPU.
+#
+#   conda env create -f environment-analysis.yml
+#   conda activate peptide-rep-analysis
+#
+# Companion to environment.yml, which is the CLUSTER environment and carries
+# boltz + torch (~3 GB, CUDA build) for running predictions. Nothing in the
+# scoring path imports either, so this file leaves them out and installs on
+# Windows or Linux in a couple of minutes.
+#
+# Division of labour:
+#   environment.yml           VALARHPC    01-05 curation + boltz predictions
+#   environment-analysis.yml  local       scoring, statistics, figures
+#
+# The shared pins below are IDENTICAL to environment.yml on purpose. The
+# curation outputs (smiles.csv, atom_maps.json) were verified byte-identical
+# across gemmi 0.6.5 / 0.7.5 and biopython 1.84, but the atom map is the
+# bridge between the two arms, so the version that built it is the version
+# that should read it.
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  # 3.12 is not required here (boltz's <3.13 cap does not apply without boltz)
+  # but it is pinned to match the cluster, so a result can be reproduced in
+  # either environment without a version difference to argue about.
+  - python=3.12
+
+  # --- structure and chemistry handling ------------------------------------
+  - gemmi=0.6.5         # mmCIF parsing: predictions and crystals alike
+  - biopython=1.84      # DockQ's dependency; also sequence alignment
+  - rdkit>=2024.09      # reads the ligand arm and replays atom_maps.json
+
+  # --- scientific stack ----------------------------------------------------
+  # numpy <2 is inherited from the cluster pin so the .npz confidence arrays
+  # written there load here without a dtype or pickle-protocol surprise.
+  - numpy>=1.26,<2.0
+  - pandas>=2.2
+  - scipy=1.13.1        # superposition, statistics
+  - scikit-learn=1.6.1
+  - pyyaml=6.0.2        # reads the input YAMLs back for provenance checks
+  - matplotlib-base>=3.8    # figures; -base skips the unused GUI backends
+
+  - pip
+  - pip:
+      # DockQ, fnat, iRMS, LRMS between a prediction and the crystal. Both
+      # arms go through this one code path, which is the point: the ligand
+      # arm's peptide is reconstructed into residues via atom_maps.json
+      # first, so neither arm gets its own special-case scorer.
+      - DockQ==2.1.3
+
+      # Chemistry validity per arm: stereocentres, bond lengths, clashes.
+      # The chain route cannot emit a D-amino acid; the ligand route can,
+      # and whether it does is one of the findings.
+      - posebusters==0.6.5
