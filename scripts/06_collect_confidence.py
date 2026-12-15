@@ -1,21 +1,5 @@
 #!/usr/bin/env python3
 """Scrape Boltz confidence JSONs into one tidy table.
-
-Reads  runs/predictions/<PDB>-<arm>/
-         predictions/<arm>/confidence_<arm>_model_<k>.json
-         run.meta
-Joins   data/curated/complexes.csv  (seen_unseen, lengths)
-Writes  results/confidence.csv      one row per (pdb_id, arm, seed, model)
-
-Standard library only: no gemmi, rdkit or numpy, so this runs before the
-analysis environment exists.
-
-Chain indices: 0 = receptor, 1 = peptide.  04_write_inputs.py always emits the
-receptor first, and both arms agree (receptor chains_ptm is the high one in
-each).  Nothing downstream should re-derive this.
-
-pair_chains_iptm is ASYMMETRIC -- [0][1] != [1][0].  Both are recorded;
-pick one convention in the analysis and hold it for all complexes.
 """
 
 import csv

@@ -39,6 +39,15 @@ dependencies:
   # numpy <2 is inherited from the cluster pin so the .npz confidence arrays
   # written there load here without a dtype or pickle-protocol surprise.
   - numpy>=1.26,<2.0
+
+  # Force OpenBLAS instead of MKL.  NOT cosmetic: conda-forge's current MKL
+  # (2026.x) is ABI-incompatible with numpy 1.26, and the mismatch does not
+  # surface at import -- it hard-crashes the interpreter at the first
+  # numpy.linalg call (Windows exception 0xc06d007f, no traceback, exit 127).
+  # Every structural metric here superposes, every superposition is an SVD, so
+  # the whole scoring path dies on a broken BLAS.  OpenBLAS has no version
+  # coupling to numpy and is what conda-forge uses by default on Linux.
+  - libblas=*=*openblas
   - pandas>=2.2
   - scipy=1.13.1        # superposition, statistics
   - scikit-learn=1.6.1
