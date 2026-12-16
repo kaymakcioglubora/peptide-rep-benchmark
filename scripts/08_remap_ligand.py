@@ -22,6 +22,8 @@ import re
 import sys
 
 
+import _runid
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRED = os.path.join(ROOT, "runs", "predictions")
 DEST = os.path.join(ROOT, "runs", "scoring")
@@ -186,18 +188,41 @@ def main():
     written = 0
     pairs_checked = 0
 
+    # Which seeds actually exist on disk, per complex. Discovered rather than
+    # assumed: a seed whose jobs have not finished yet simply is not here, and
+    # this script must stay usable mid-run rather than only after all 1230
+    # predictions land.
+    # Keyed (pdb, arm, seed) -> the directory name as it is on disk, and the
+    # set of seeds actually present per complex. Discovered by listing rather
+    # than by generating names from complexes.csv x seeds: a seed whose jobs
+    # have not finished is simply absent, and this script has to stay usable
+    # mid-run rather than only once all 1230 predictions have landed.
+    run_dirs = {}
+    seeds_present = {}
+    for name in (sorted(os.listdir(PRED)) if os.path.isdir(PRED) else []):
+        parsed = _runid.parse(name)
+        if parsed:
+            run_dirs[parsed] = name
+            seeds_present.setdefault(parsed[0], set()).add(parsed[2])
+
     for pdb_id in ids:
+      for seed in sorted(seeds_present.get(pdb_id, ()), key=lambda x: int(x)):
+        # The arm pair is compared WITHIN one seed. Comparing chain seed 0
+        # against ligand seed 3 would reintroduce sampling noise into the very
+        # contrast the design exists to isolate.
         seqs = {}
 
         for arm in ("chain", "ligand"):
+            run_dir = run_dirs.get((pdb_id, arm, seed))
+            if run_dir is None:
+                continue
             pattern = os.path.join(
-                PRED, "%s-%s" % (pdb_id, arm), "predictions", arm,
-                "%s_model_*.cif" % arm,
+                PRED, run_dir, "predictions", arm, "%s_model_*.cif" % arm,
             )
             for src in sorted(glob.glob(pattern)):
                 m = re.search(r"_model_(\d+)\.cif$", src)
                 model = m.group(1) if m else "0"
-                label = "%s-%s model %s" % (pdb_id, arm, model)
+                label = "%s-%s-s%s model %s" % (pdb_id, arm, seed, model)
                 try:
                     rows = read_atom_site(src)
                     if arm == "ligand":
@@ -210,7 +235,7 @@ def main():
                     problems.append(str(exc))
                     continue
 
-                out_dir = os.path.join(DEST, "%s-%s" % (pdb_id, arm))
+                out_dir = os.path.join(DEST, _runid.dirname(pdb_id, arm, seed))
                 os.makedirs(out_dir, exist_ok=True)
                 out = os.path.join(out_dir, "model_%s.cif" % model)
                 rows = canonicalise(rows)

@@ -7,6 +7,8 @@ import json
 import os
 import sys
 
+import _runid
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRED = os.path.join(ROOT, "runs", "predictions")
 MANIFEST = os.path.join(ROOT, "data", "curated", "complexes.csv")
@@ -74,10 +76,12 @@ def main():
         run_dir = os.path.join(PRED, name)
         if not os.path.isdir(run_dir):
             continue
-        if "-" not in name:
-            problems.append("%s: directory name is not <PDB>-<arm>" % name)
+        parsed = _runid.parse(name)
+        if parsed is None:
+            problems.append(
+                "%s: not a run directory (<PDB>-<arm>-s<seed>)" % name)
             continue
-        pdb_id, arm = name.rsplit("-", 1)
+        pdb_id, arm, seed = parsed
 
         meta = read_meta(os.path.join(run_dir, "run.meta"))
         if meta.get("pdb_id") and meta["pdb_id"] != pdb_id:
@@ -86,6 +90,12 @@ def main():
             )
         if meta.get("arm") and meta["arm"] != arm:
             problems.append("%s: run.meta says arm=%s" % (name, meta["arm"]))
+        # run.meta records what Boltz was actually given; the directory name is
+        # only what the submitter intended. Disagreement is a real problem.
+        if meta.get("seed") and meta["seed"] != seed:
+            problems.append(
+                "%s: directory says seed=%s, run.meta says seed=%s"
+                % (name, seed, meta["seed"]))
 
         pred_dir = os.path.join(run_dir, "predictions", arm)
         if not os.path.isdir(pred_dir):
@@ -114,7 +124,7 @@ def main():
             row = {
                 "pdb_id": pdb_id,
                 "arm": arm,
-                "seed": meta.get("seed", ""),
+                "seed": meta.get("seed", "") or seed,
                 "model": model,
                 "chains_ptm_receptor": chains.get("0", ""),
                 "chains_ptm_peptide": chains.get("1", ""),
