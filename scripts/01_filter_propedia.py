@@ -17,8 +17,9 @@ METHOD = "X-RAY DIFFRACTION"
 MAX_RESOLUTION = 2.5
 MIN_PEP_LEN, MAX_PEP_LEN = 5, 25
 MAX_RECEPTOR_LEN = 600
-# Boltz-2 training cutoff, required for seen/unseen-tier representation
-TRAINING_CUTOFF = "2021-09-30"
+# Boltz-2 training cutoff, required for seen/unseen-tier representation.
+# SOURCE: the Boltz-2 paper 
+TRAINING_CUTOFF = "2023-06-01"
 
 # A candiate is rejected if its receptor is >= this identity against any previously accepted candidate.
 MAX_RECEPTOR_IDENTITY = 0.40
