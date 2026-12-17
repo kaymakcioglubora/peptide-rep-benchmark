@@ -12,6 +12,8 @@ import re
 import statistics
 import sys
 
+import _runid
+
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRED = os.path.join(ROOT, "runs", "predictions")
@@ -115,24 +117,41 @@ def main():
             failures.append("%s: absent from atom_maps.json" % pdb_id)
             continue
         atoms = maps[pdb_id]["atoms"]
-        pattern = os.path.join(
-            PRED, "%s-ligand" % pdb_id, "predictions", "ligand", "ligand_model_*.cif")
-        cifs = sorted(glob.glob(pattern))
+
+        # One output directory per seed: <pdb>-ligand-s<seed>. Atom ORDER is a
+        # property of the SMILES and RDKit's traversal of it, not of sampling,
+        # so all five seeds must agree -- checking every one is cheap insurance
+        # against a permutation in a single run, which would silently mislabel
+        # every residue that run's remap produces.
+        #
+        # _runid.parse rather than trusting the glob: it is what rejects the
+        # helper directories, and it is the same parser 08-11 use, so a
+        # directory this gate accepts is one the rest of the chain will see.
+        cifs = []
+        for d in sorted(glob.glob(os.path.join(PRED, "%s-ligand-s*" % pdb_id))):
+            parsed = _runid.parse(os.path.basename(d))
+            if parsed is None:
+                continue
+            for path in sorted(glob.glob(os.path.join(
+                    d, "predictions", "ligand", "ligand_model_*.cif"))):
+                cifs.append((parsed[2], path))
+
         if not cifs:
             failures.append("%s: no ligand-arm CIF" % pdb_id)
             continue
-        for cif in cifs:
+        for seed, cif in cifs:
             m = re.search(r"_model_(\d+)\.cif$", cif)
             model = m.group(1) if m else "?"
             map_ok, detail = check_one(cif, atoms)
-            row = {"pdb_id": pdb_id, "model": model, "map_ok": int(map_ok)}
+            row = {"pdb_id": pdb_id, "seed": seed, "model": model,
+                   "map_ok": int(map_ok)}
             row.update(detail)
             results.append(row)
             if not map_ok:
-                failures.append("%s model %s: %s"
-                                % (pdb_id, model, detail.get("error", "")))
+                failures.append("%s seed %s model %s: %s"
+                                % (pdb_id, seed, model, detail.get("error", "")))
 
-    cols = ["pdb_id", "model", "map_ok", "n_map", "n_cif",
+    cols = ["pdb_id", "seed", "model", "map_ok", "n_map", "n_cif",
             "N-CA", "CA-C", "C-O", "C-N(+1)", "error"]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
