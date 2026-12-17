@@ -228,6 +228,8 @@ docs/
 # Raw downloads are regenerable (see scripts/ docstrings) and large.
 data/raw/
 # Model outputs: large, regenerable from inputs/ + the pinned Boltz version.
-runs/
+runs/*
+!runs/inputs/
+
 # The curated manifest IS the spine of the project -- keep it in git.
 !data/curated/

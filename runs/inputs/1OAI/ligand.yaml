@@ -1,0 +1,9 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: PTLSPEQQEMLQAFSTQSGMNLEWSQKCLQDNNWDYTRSAQAFTHLKAKGEIPEVAFMK
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/1OAI_A.a3m
+  - ligand:
+      id: B
+      smiles: 'NCCCC[C@H](NC(=O)[C@H](CO)NC(=O)CNC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1ccccc1)NC(=O)CNC(=O)[C@H](CO)NC(=O)[C@@H](N)CC(=O)O)C(=O)O'

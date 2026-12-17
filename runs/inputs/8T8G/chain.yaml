@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: LPVIGGIAIPELGINLPIFKGLGNTELIYGAGTMKEEQVMGGENNYSLASHHIFGITGSSQMLFSPLERAQNGMSIYLTDKEKIYEYIIKDVFTVAPERVDVIDDTAGLKEVTLVTATDIEATERIIVKGELKTEYDFDKAPADVLKAFNHSYNQVS
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/8T8G_A.a3m
+  - protein:
+      id: B
+      sequence: LPALAG
+      msa: empty

@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: MPPRVRRRVEELLRRARELAEELGIRVEVLEVDPEYELELTAVITLAILAVLAPPERQDEVLELLRETLKTLSEVVESLAVSIWAPPEREEAARRVERLVEEAFNTTPETRERARKLRDEARRDAEPDEVVVAVHLVPK
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/9CC6_A.a3m
+  - protein:
+      id: B
+      sequence: PGFGVGRGLAP
+      msa: empty

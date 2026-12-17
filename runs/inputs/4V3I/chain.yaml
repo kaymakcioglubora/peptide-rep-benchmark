@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: DNPNVLIDAATPLFGLSLRVNIEQIYRQTIEEIKAIEIELTEQGYEHAILMAYRYILCAFLDESVMGTEWGASSLWAEHSMLSRFHNETWGGEKVFTILSRLEGEPHRYQALLAFIYHCLILGFEGKYRVMEGGQAEREKVISRLHQLLSSLE
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/4V3I_A.a3m
+  - protein:
+      id: B
+      sequence: DLTRP
+      msa: empty

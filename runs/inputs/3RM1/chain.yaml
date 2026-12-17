@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: MSELEKAVVALIDVFHQYSGREGDKHKLKKSELKELINNELSHFLEEIKEQEVVDKVMETLDSNGDGECDFQEFMAFVAMITTACHEFF
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/3RM1_A.a3m
+  - protein:
+      id: B
+      sequence: TKIDWNKIL
+      msa: empty

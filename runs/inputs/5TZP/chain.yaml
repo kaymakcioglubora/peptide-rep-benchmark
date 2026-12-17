@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: MKDETYYIALNMIQNYIIEYNTNKPRKSFVIDSISYDVLKAACKSVIKTNYNEFDIIISRNIDFNVIVTQVLEDKINWGRIITIIAFCAYYSKKVKQDTSPQYYDGIISEAITDAILSKYRSWFIDQDYWNGIRIYKN
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/5TZP_A.a3m
+  - protein:
+      id: B
+      sequence: ISSAIQVGHQLALIGDEFNRAY
+      msa: empty

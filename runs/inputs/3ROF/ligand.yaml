@@ -1,0 +1,9 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: AYFQGMVDVAFVCLGNICRSPMAEAIMRQRLKDRNIHDIKVHSRGTGSWNLGEPPHEGTQKILNKHNIPFDGMISELFEATDDFDYIVAMDQSNVDNIKSINPNLKGQLFKLLEFSNMEESDVPDPYYTNNFEGVYDMVLSSCDNLIDYIVKDANLKG
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/3ROF_A.a3m
+  - ligand:
+      id: B
+      smiles: 'N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)NCC(=O)N[C@@H](CO)C(=O)O'

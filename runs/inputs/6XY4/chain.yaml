@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: NYNIEKVLNVYLRDLRIESLNNNELEILIMIRECCEVIKKDYKTEFNEICNFILQNNKSCYDINDVKNIIIETINSRPSVILASISLLSIIIKKKKDENNDDDLALNELINKFSSYQKDIISFVEKN
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/6XY4_A.a3m
+  - protein:
+      id: B
+      sequence: SSAAQLTAARLKALGDELHQRTMW
+      msa: empty

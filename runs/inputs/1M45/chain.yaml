@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: TRANKDIFTLFDKKGQGAIAKDSLGDYLRAIGYNPTNQLVQDIINASLASSLTLDQITGLIEVNEKELDATTKAKTEDFVKAFQVFDKESTGKVSVGDLRYMLTGLGEKLTDAEVDELLKGVEVDSNGEIDYKKFIEDVLRQ
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/1M45_A.a3m
+  - protein:
+      id: B
+      sequence: QISQAIKYLQNNIKGFIIRQRVNDE
+      msa: empty

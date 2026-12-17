@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: AYFQGMVDVAFVCLGNICRSPMAEAIMRQRLKDRNIHDIKVHSRGTGSWNLGEPPHEGTQKILNKHNIPFDGMISELFEATDDFDYIVAMDQSNVDNIKSINPNLKGQLFKLLEFSNMEESDVPDPYYTNNFEGVYDMVLSSCDNLIDYIVKDANLKG
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/3ROF_A.a3m
+  - protein:
+      id: B
+      sequence: HHHHHGS
+      msa: empty

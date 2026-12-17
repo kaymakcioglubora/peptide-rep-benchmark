@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: PQFNEDTLQQRLQALIESAGENWTYAIFWQISHDFDSSTGDNTVILGWGDGYYKGENTAEQEHRKRVIRELNSLEEVTDTEWFFLVSMTQSFVNGVGLPGESFLNSRVIWLSGSGALTGSGCERAGQGQIYGLKTMVCIATQNGVVELGSSEVISQSSDLMHKVNNLFNFN
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/4RS9_A.a3m
+  - protein:
+      id: B
+      sequence: SVPQARKASLARFLEKRKE
+      msa: empty

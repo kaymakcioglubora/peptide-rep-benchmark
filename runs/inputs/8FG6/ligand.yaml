@@ -1,0 +1,9 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: GSVTFEFENLSEEAAEKVKKYVKEVAEKLGVEVKVEEEEGKLKIYVENLKEEDALDIFKYAALAAELDQEYLDMVEAAIKAYHLFKEYDENATIEITIDDEGIEVKVESGDRVVTLKFKNVSKEEVEEAVKEALKQLEAGQKKVEVEVEGG
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/8FG6_A.a3m
+  - ligand:
+      id: B
+      smiles: 'CC[C@H](C)[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCC(N)=O)NC(=O)CN)[C@@H](C)CC)C(C)C)C(=O)O'

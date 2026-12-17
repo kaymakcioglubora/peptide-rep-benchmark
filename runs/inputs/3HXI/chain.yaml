@@ -1,0 +1,10 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: EFPHPLQDSWSYYLFQFRKALDWDECLEKVATFSTIEDFWSVLTHTVRPREITYGKDLYMFKSDIMPKWEDPKNENGGRWLINVTARQDVDFLWDELLMLLIGSDWDTDEEDRQICGAVFQPRSRGSKLSVWLTSDNEEETILSIGRRIKERLELEDTIYFQPVSDQRSQTRGSDCTGKYEI
+      msa: C:/Users/bkaym/VSCode Projects/peptide-rep-benchmark/data/raw/msa/3HXI_A.a3m
+  - protein:
+      id: B
+      sequence: GRIIYDRKFLMECR
+      msa: empty
