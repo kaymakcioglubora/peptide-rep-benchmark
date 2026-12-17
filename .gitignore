@@ -229,6 +229,7 @@ docs/
 data/raw/
 # Model outputs: large, regenerable from inputs/ + the pinned Boltz version.
 runs/*
+!runs/inputs/manifest.json
 !runs/inputs/
 
 # The curated manifest IS the spine of the project -- keep it in git.
