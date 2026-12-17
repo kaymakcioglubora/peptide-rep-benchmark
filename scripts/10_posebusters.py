@@ -36,21 +36,57 @@ OUT = os.path.join(ROOT, "results", "validity.csv")
 RECEPTOR = "A"
 PEPTIDE = "B"
 
-CHECKS = [
-    "loads",                      # RDKit produced a molecule from the file
-    "sanitizes",                  # ... and it passed RDKit sanitization
+# THE NAMES BELOW ARE POSEBUSTERS' OWN KEYS, VERIFIED AGAINST ITS OUTPUT.
+# An earlier version of this list invented readable names -- "bond_lengths",
+# "aromatic_ring_flatness" -- that no module returns. They came back as None,
+# were written blank, and were then skipped by the "is not None" guard below,
+# so six of the plan's nine checks silently vanished from the endpoint while
+# the file still looked full. If you add a check here, run it once and print
+# the module's result keys first.
+#
+# Endpoint 5 of docs/analysis-plan.md: INTERNAL chemistry only.
+INTERNAL_CHECKS = [
+    "loads",                        # RDKit produced a molecule from the file
+    "sanitizes",                    # ... and it survived sanitization
     "passes_valence_checks",
     "passes_kekulization",
-    "all_atoms_connected",        # no fragment floating free of the peptide
-    "bond_lengths",
-    "bond_angles",
-    "internal_steric_clash",      # atoms overlapping within the peptide
-    "aromatic_ring_flatness",
-    "double_bond_flatness",
-    "not_too_many_smallest_rings",
-    "no_internal_clash",
-    "no_clashes",                 # peptide against the receptor
+    "all_atoms_connected",          # no fragment floating free of the peptide
+    "bond_lengths_within_bounds",   # pb: check_geometry
+    "bond_angles_within_bounds",    # pb: check_geometry
+    "flatness_passes",              # pb: check_flatness -- aromatic rings AND
+                                    # double bonds in one key, where the plan
+                                    # names two. One key, both checks.
 ]
+# `not_too_many_smallest_rings` is in the plan but this PoseBusters version
+# exposes no such check from any module it offers. Omitted rather than faked.
+
+# Measured and reported, but DELIBERATELY NOT part of the endpoint.
+#
+# The first two are excluded by docs/analysis-plan.md as written: a peptide
+# placed in the wrong pocket is a POSE error that DockQ and RMSD already
+# measure, so counting it here would score the same mistake twice, once as
+# geometry and once as chemistry.
+#
+# no_internal_clash is excluded by the amendment recorded in the plan's
+# "Deviations" section. PoseBusters judges "too close" against ETKDG
+# distance-geometry bounds built for a flexible SMALL MOLECULE, where parts
+# far apart in the graph should not touch. A folded peptide breaks that
+# premise: an alpha helix puts residue i beside residue i+3 by construction,
+# and a beta sheet does the same across strands. Measured on this dataset the
+# check fails 51% of chain-arm structures that reproduce the crystal to
+# within 1 A -- structures that are demonstrably CORRECT -- while its failure
+# rate climbs 29% -> 48% -> 70% across the peptide-length terciles. It counts
+# atom pairs, not errors. Left in the endpoint it supplied 582 of 602 total
+# failures and was the sole source of endpoint 5's significance (p = 0.0002
+# with it, p = 0.66 without), pointing against the chain arm purely because
+# chain-arm peptides pack tighter.
+CONTEXT_CHECKS = [
+    "no_clashes",                   # peptide against the receptor
+    "not_too_far_away",             # peptide still in contact at all
+    "no_internal_clash",            # atoms overlapping within the peptide
+]
+
+CHECKS = INTERNAL_CHECKS + CONTEXT_CHECKS
 
 
 def split_structure(path):
@@ -181,7 +217,11 @@ def main():
                     # and "failed" are different and must not be summed
                     # together into a validity count
                     row[name] = "" if v is None else int(bool(v))
-                failed = [n for n in CHECKS
+                # INTERNAL_CHECKS, not CHECKS: n_failed and pb_valid are
+                # endpoint 5, and the three CONTEXT_CHECKS are excluded from
+                # it -- two by the plan, one by its amendment. All three stay
+                # in the CSV as their own columns.
+                failed = [n for n in INTERNAL_CHECKS
                           if res.get(n) is not None and not res[n]]
                 row["n_failed"] = len(failed)
                 row["failed"] = ";".join(failed)

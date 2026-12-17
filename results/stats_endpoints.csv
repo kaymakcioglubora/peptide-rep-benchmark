@@ -1,0 +1,8 @@
+endpoint,role,metric_column,lower_is_better,n,median_diff,ci_lo,ci_hi,median_interpretable,favour_chain,favour_ligand,ties,p_wilcoxon,p_sign,p_holm,holm_family_size
+peptide backbone RMSD (A),primary,peptide_rmsd_bb,1,123,9.110300,5.730500,11.406500,1,115,8,0,1.56604e-20,2.07898e-25,,6
+DockQ,secondary,dockq,0,119,0.607298,0.463130,0.661476,1,112,7,0,8.96304e-21,1.79588e-25,5.37783e-20,6
+fraction of native contacts,secondary,fnat,0,119,0.625000,0.500000,0.707317,1,109,4,6,4.77529e-20,1.28639e-27,1.91012e-19,6
+all-atom peptide RMSD (A),secondary,peptide_rmsd_all,1,123,9.277200,6.264700,11.439600,1,118,5,0,1.04558e-20,4.24044e-29,5.37783e-20,6
+iptm,secondary,iptm,0,123,0.069569,0.057698,0.084848,1,114,9,0,3.76005e-17,2.68292e-24,7.5201e-17,6
+internal chemistry failures,secondary,n_failed,1,123,0.000000,0.000000,0.000000,0,1,1,121,0.654721,1,0.654721,6
+receptor-contact overlap (Jaccard),secondary,contact_jaccard,0,123,0.233900,0.181000,0.310000,1,114,5,4,1.56547e-19,5.74345e-28,4.6964e-19,6

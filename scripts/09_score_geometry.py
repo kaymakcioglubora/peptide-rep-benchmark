@@ -349,7 +349,8 @@ def main():
         loaded = {}
         for arm in ("chain", "ligand"):
             # One glob per arm across ALL seeds. Each (seed, model) is scored
-            # as its own row for now
+            # as its own row; combining seeds (best-of-5) is the analysis
+            # step's job, not the measurement's.
             for d in sorted(glob.glob(
                     os.path.join(SCORING, "%s-%s-s*" % (pdb_id, arm)))):
               parsed = _runid.parse(os.path.basename(d))
@@ -372,7 +373,12 @@ def main():
                     notes.append(
                         "%s: modified residues modelled as UNK -- receptor %d, "
                         "peptide %d" % (label, unk_rec, unk_pep))
-                loaded[(arm, model_id)] = (path, chains, unk_rec, unk_pep)
+                # SEED IS PART OF THE KEY. Without it all five seeds write to
+                # one slot, s0-s3 are overwritten by s4, and the script reports
+                # 246 rows instead of 1230 while looking entirely healthy -- the
+                # per-seed NOTE lines still print, because they are emitted
+                # above this line.
+                loaded[(arm, seed, model_id)] = (path, chains, unk_rec, unk_pep)
 
         if not loaded:
             problems.append("%s: no scoreable models" % pdb_id)
@@ -391,7 +397,11 @@ def main():
             if "CA" in names
         ])
 
-        for (arm, model_id), (path, chains, unk_rec, unk_pep) in sorted(loaded.items()):
+        # `seed` is unpacked here, not inherited from the loader loop above:
+        # that variable survives the loop holding only the last seed seen, so
+        # every row would be stamped with it.
+        for (arm, seed, model_id), (path, chains, unk_rec, unk_pep) in sorted(
+                loaded.items(), key=lambda kv: (kv[0][0], int(kv[0][1]), kv[0][2])):
             model_ca = np.array([
                 atoms["CA"] for (_n, atoms), names in zip(chains[RECEPTOR], rec_shared)
                 if "CA" in names
@@ -450,11 +460,13 @@ def main():
             try:
                 stripped = write_dockq_input(
                     path, chains,
-                    os.path.join(DOCKQ_DIR, "%s-%s-%s.cif" % (pdb_id, arm, model_id)))
+                    os.path.join(DOCKQ_DIR, "%s-%s-s%s-%s.cif"
+                                 % (pdb_id, arm, seed, model_id)))
                 row.update(run_dockq(stripped, native_path))
             except Exception as exc:
-                problems.append("%s-%s model %s: DockQ failed: %s: %s"
-                                % (pdb_id, arm, model_id, type(exc).__name__, exc))
+                problems.append("%s-%s-s%s model %s: DockQ failed: %s: %s"
+                                % (pdb_id, arm, seed, model_id,
+                                   type(exc).__name__, exc))
             rows.append(row)
 
     cols = ["pdb_id", "arm", "seed", "model", "seen_unseen", "peptide_len",

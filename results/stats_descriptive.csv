@@ -1,0 +1,31 @@
+section,measure,arm,n,value,note
+parameters,alpha,,,0.05,two-sided
+parameters,bootstrap_resamples,,,10000,percentile method
+parameters,bootstrap_seed,,,20261217,fixed for reproducibility
+parameters,seed_rule,,,best of 5 by confidence_score,chosen independently within each arm
+parameters,primary_endpoint,,,peptide backbone RMSD (A),
+parameters,holm_family_size,,,6,secondary endpoints
+parameters,complexes_paired,,,123,
+calibration,spearman_rho,peptide as protein chain,119,0.358382,"iptm vs DockQ, within arm"
+calibration,spearman_p,peptide as protein chain,119,6.28113e-05,
+calibration,spearman_rho,peptide as ligand SMILES,119,0.629376,"iptm vs DockQ, within arm"
+calibration,spearman_p,peptide as ligand SMILES,119,1.77199e-14,
+success_rate,acceptable,peptide as protein chain,119,112,DockQ >= 0.23; 94.1% of n
+success_rate,medium,peptide as protein chain,119,109,DockQ >= 0.49; 91.6% of n
+success_rate,high,peptide as protein chain,119,97,DockQ >= 0.80; 81.5% of n
+success_rate,acceptable,peptide as ligand SMILES,119,57,DockQ >= 0.23; 47.9% of n
+success_rate,medium,peptide as ligand SMILES,119,35,DockQ >= 0.49; 29.4% of n
+success_rate,high,peptide as ligand SMILES,119,13,DockQ >= 0.80; 10.9% of n
+diagnostic,N->C reversal,peptide as protein chain,123,5,count; 4.1% of n
+diagnostic,N->C reversal,peptide as ligand SMILES,123,41,count; 33.3% of n
+diagnostic,contact precision,peptide as protein chain,123,0.944400,median
+diagnostic,contact precision,peptide as ligand SMILES,123,0.733300,median
+diagnostic,contact recall,peptide as protein chain,123,0.950000,median
+diagnostic,contact recall,peptide as ligand SMILES,123,0.769200,median
+diagnostic,receptor CA RMSD (A) [control],peptide as protein chain,123,0.657700,median
+diagnostic,receptor CA RMSD (A) [control],peptide as ligand SMILES,123,0.853500,median
+seed_spread,median_sd,peptide as protein chain,123,0.002900,"SD of iptm across 5 seeds, per complex"
+seed_spread,p90_sd,peptide as protein chain,123,0.025559,
+seed_spread,median_sd,peptide as ligand SMILES,123,0.029525,"SD of iptm across 5 seeds, per complex"
+seed_spread,p90_sd,peptide as ligand SMILES,123,0.065889,
+seed_spread,ligand_over_chain,,,10.1803,ratio of median seed-to-seed SD
